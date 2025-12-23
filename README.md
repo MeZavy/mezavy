@@ -1,10 +1,10 @@
-<h1>Hello, I'm mezavy 💯</h1>
+<h1>Hello, I'm mezavy</h1>
 
 <h3>I am a UI Developer from Canada 🇨🇦</h3>
 <h3>I specialize in modern interfaces using XAML, HTML, and Electron.</h3>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=virtualtable&label=Profile%20views&color=0e75b6&style=flat" alt="mezavy views" />
+  <img src="https://komarev.com/ghpvc/?username=mezavy&label=Profile%20views&color=0e75b6&style=flat" alt="mezavy views" />
 </p>
 
 <h3>Connect with me:</h3>
@@ -14,7 +14,7 @@
   </a>
 </p>
 
-<h3>Languages & Tools I Use 😆</h3>
+<h3>Languages</h3>
 <p>
   <!-- Editor -->
   <a href="https://code.visualstudio.com/" target="_blank">
