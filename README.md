@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=for-the-badge&color=blueviolet" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=mezavy&style=for-the-badge&color=blueviolet" alt="profile views"/>
 </p>
